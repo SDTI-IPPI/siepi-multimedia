@@ -153,5 +153,13 @@
 		],
 		"audios":[],
 		"videos":[]
+	},
+	{
+		"title":"VOCABULARIO", 
+		"images":[
+			{ "desc":"ngigua", "src":"https://sdti-ippi.github.io/siepi-multimedia/v2/img/post-vocabulario/mixteco-animales-domesticos-2026-12.webp", "type":"pdf", "pdf":"https://sdti-ippi.github.io/siepi-multimedia/v2/pdf/post-vocabulario/mixteco-animales-domesticos-2026-12.pdf" }
+		],
+		"audios":[],
+		"videos":[]
 	}
 ]
